@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Nayana Pawar 👋</h1>
-<h3 align="center">M.Sc. Informatik Student · Software Engineer · ML & Data Analysis Enthusiast</h3>
+<h3 align="center">M.Sc. Informatik Student · Software Engineer </h3>
 
 <p align="center">
   Exploring machine learning, image analysis, data-intensive systems, and practical software development
@@ -22,14 +22,14 @@
 
 ## About Me
 
-I am a Master’s student in **Informatik at Julius-Maximilians-Universität Würzburg** with around **3 years of professional experience as a Software Engineer**. My background combines software development, integration technologies, databases, and growing interest in **machine learning, data analysis, and applied AI**.
+I am a Master’s student in **Informatik at Julius-Maximilians-Universität Würzburg** with around **3 years of professional experience as a Software Engineer**. My background combines software development, integration technologies, databases, and growing interest in **machine learning and data analysis**.
 
 I previously worked at **LTIMindtree**, where I contributed to enterprise projects involving **webMethods, MuleSoft, API support, testing, client collaboration, and technical documentation**.
 
 I am currently working as a **HiWi at Julius-Maximilians-Universität Würzburg** in the **Chair of Biochemistry and Molecular Biology**, in collaboration with the **Chair of Computational and Theoretical Biology**, supporting **image analysis, analysis pipelines, and method comparison tasks**.
 
-- 🏢 **Currently:** HiWi @ JMU Würzburg — Biochemistry & Molecular Biology × Computational & Theoretical Biology
-- 💼 **Previous Experience:** Software Engineer @ LTIMindtree
+- 🏢 **Currently:** HiWi @ JMU Würzburg 
+- 💼 **Previous Experience:** Software Engineer @ LTIMindtree- 3 years
 - 🎓 **Studying:** M.Sc. Informatik, University of Würzburg
 - 📄 **Publication:** Springer paper on phishing attack detection using machine learning
 - 🏅 **Award:** Deutschlandstipendium Scholar
