@@ -92,40 +92,36 @@ I pick up new technologies quickly and I'm open to learning whatever the work ne
 
 ## Featured Projects
 
-### LLM-Based Improvement of Neural Networks (ongoing)
-Fine-tuning an LLM and writing an agent that improves neural network models automatically.
+### 1. LLM-Based Improvement of Neural Networks (ongoing)
+- Fine-tuning an LLM and writing an agent that improves neural network models automatically
+- **Tech:** `Python` `LLM Fine-tuning` `vLLM`
 
-**Tech:** `Python` `LLM Fine-tuning` `vLLM`
+### 2. RL-Based Spacecraft Reorientation Control (ongoing, team of five)
+- Simulation sub-team, working on the Gymnasium wrapper so that Stable-Baselines3 can train on the simulation
+- **Tech:** `Python` `Gymnasium` `Stable-Baselines3`
 
-### RL-Based Spacecraft Reorientation Control (ongoing, team of five)
-Simulation sub-team, working on the Gymnasium wrapper so that Stable-Baselines3 can train on the simulation.
+### 3. [Inference Statistics for Neural Networks](https://github.com/nayana7320/nn-dataset)
+- Ran batch CPU and GPU inference (timing, memory use) for a large library of neural networks
+- Results submitted as pull requests to the open-source nn-dataset repository
+- **Tech:** `Python` `PyTorch`
 
-**Tech:** `Python` `Gymnasium` `Stable-Baselines3`
+### 4. [Gesture-Controlled Slideshow](https://github.com/nayana7320/Gesture-Classification-System) (team of three)
+- Real-time gesture recognition from webcam pose data to control a slideshow
+- Neural network, PCA and optimisers written from scratch in NumPy
+- **Tech:** `Machine Learning` `Python` `NumPy` `MediaPipe`
 
-### [Inference Statistics for Neural Networks](https://github.com/nayana7320/nn-dataset)
-Ran batch CPU and GPU inference (timing, memory use) for a large library of neural networks. Results submitted as pull requests to the open-source nn-dataset repository.
+### 5. Phishing Attack Detection Using Machine Learning
+- Machine learning project focused on detecting malicious URLs using classification algorithms, especially Gradient Boosting Classifier
+- Published by Springer: [read the paper](https://link.springer.com/chapter/10.1007/978-981-99-2058-7_33)
+- **Tech:** `Python` `Machine Learning` `Classification`
 
-**Tech:** `Python` `PyTorch`
+### 6. Blood Bank Management Database System
+- Designed and developed a database-driven system to organize and manage blood bank records
+- **Tech:** `HTML` `CSS` `JavaScript` `PHP` `MySQL`
 
-### [Gesture-Controlled Slideshow](https://github.com/nayana7320/Gesture-Classification-System) (team of three)
-Real-time gesture recognition from webcam pose data to control a slideshow. Neural network, PCA and optimisers written from scratch in NumPy.
-
-**Tech:** `Machine Learning` `Python` `NumPy` `MediaPipe`
-
-### Phishing Attack Detection Using Machine Learning
-Machine learning project focused on detecting malicious URLs using classification algorithms, especially Gradient Boosting Classifier. Published by Springer: [read the paper](https://link.springer.com/chapter/10.1007/978-981-99-2058-7_33).
-
-**Tech:** `Python` `Machine Learning` `Classification`
-
-### Blood Bank Management Database System
-Designed and developed a database-driven system to organize and manage blood bank records.
-
-**Tech:** `HTML` `CSS` `JavaScript` `PHP` `MySQL`
-
-### SVM on Breast Cancer Dataset
-Mini-project applying Support Vector Machine (SVM) in Python for prediction and analysis, done during an internship at TechTrunk Ventures.
-
-**Tech:** `Python` `SVM` `Machine Learning`
+### 7. SVM on Breast Cancer Dataset
+- Mini-project applying Support Vector Machine (SVM) in Python for prediction and analysis, done during an internship at TechTrunk Ventures
+- **Tech:** `Python` `SVM` `Machine Learning`
 
 ---
 
